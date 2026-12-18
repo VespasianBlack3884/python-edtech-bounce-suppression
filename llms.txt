@@ -1,0 +1,19 @@
+# python-edtech-bounce-suppression
+
+> Python course deadline reminders with hard-bounce suppression and an opinionated delivery decision.
+
+## What this repository proves
+
+User outcome: A typed course deadline workflow that makes the hard-bounce skip decision explicit before sending.
+Use case: edtech-bounce-handling
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `email.suppression.check`
+
+Infrai capabilities used: email.suppression.check, email.send
+Runnable entry points: see README.md
+Verification sources: `test_deadline_delivery.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
